@@ -3,3 +3,6 @@
 lr1
 __pycache__/
 *.pyc
+.DS_Store
+__pycache__/
+*.pyc
